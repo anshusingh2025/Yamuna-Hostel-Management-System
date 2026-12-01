@@ -23,9 +23,19 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-q2bkuzn9=kcac14$c5q86ryqtq8k!2sg!*xne+s5sn4m962vgj'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
 
 ALLOWED_HOSTS = []
+DEBUG = False
+
+ALLOWED_HOSTS = [
+    'yamuna-hostel-management-system-5.onrender.com',
+    'localhost',
+    '127.0.0.1',
+]
+
+CSRF_TRUSTED_ORIGINS = [
+    'https://yamuna-hostel-management-system-5.onrender.com',
+]
 
 LOGIN_URL = "/login/"
 
